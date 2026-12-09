@@ -9,16 +9,15 @@ public class Nomi {
 	
 	public void inserisciNomi() {
 		
-		String nome = "";
+		System.out.print("Inserisci un nome: ");
+	    String nome = input.nextLine();
 		
 		while (!nome.equals("stop")) {
 			
-			System.out.print("Inserisci un nome: ");
-			nome = input.nextLine();
-			
-			if (!nome.equals("stop")) {
-			    nomi.add(nome);
-			}
+			 nomi.add(nome);
+
+		     System.out.print("Inserisci un nome: ");
+		     nome = input.nextLine();
 		}
 	}
 	public void stampaLista() {
